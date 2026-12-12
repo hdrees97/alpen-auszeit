@@ -288,6 +288,7 @@
       letter-spacing: 0.16em;
       text-transform: uppercase;
       color: var(--gold);
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
     }
 
     h1, h2 {
@@ -491,6 +492,180 @@
       gap: 6px;
     }
 
+    .ext-link-pill {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 99px;
+      background: rgba(214, 173, 114, 0.18);
+      border: 1px solid rgba(214, 173, 114, 0.55);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #faebd0;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      position: relative;
+      z-index: 30;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .ext-link-pill:active {
+      transform: scale(0.96);
+    }
+
+    .ext-link-pill:hover {
+      background: rgba(214, 173, 114, 0.28);
+    }
+
+    /* Slide 5: Interactive Königssee Hiking Route Showcase */
+    .route-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .route-photo-layer {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.04);
+      transition: opacity 0.45s ease, transform 0.65s ease;
+    }
+
+    .route-photo-layer.shown {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .route-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      position: relative;
+      z-index: 30;
+    }
+
+    .route-tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 8px;
+      border-radius: 13px;
+      background: rgba(14, 19, 23, 0.65);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: rgba(246, 242, 234, 0.85);
+      font-family: var(--sans);
+      font-size: 11px;
+      line-height: 1.25;
+      text-align: center;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.22s ease;
+    }
+
+    .route-tab.active {
+      background: rgba(214, 173, 114, 0.22);
+      border-color: var(--gold);
+      color: #fff3de;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    }
+
+    .route-card {
+      background: rgba(14, 19, 23, 0.74);
+      border: 1px solid rgba(214, 173, 114, 0.38);
+      border-radius: 18px;
+      padding: 14px 15px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+      z-index: 30;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.42);
+    }
+
+    .route-card-head {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .route-name {
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 600;
+      color: var(--ivory);
+      line-height: 1.15;
+    }
+
+    .route-waypoints {
+      font-size: 11.5px;
+      color: var(--gold);
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .route-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+    }
+
+    .route-stat {
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 11px;
+      padding: 7px 6px;
+      text-align: center;
+    }
+
+    .route-stat strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ivory);
+    }
+
+    .route-stat span {
+      display: block;
+      font-size: 10px;
+      color: rgba(246, 242, 234, 0.65);
+      margin-top: 1px;
+    }
+
+    .route-desc {
+      font-size: 12.5px;
+      line-height: 1.48;
+      color: rgba(246, 242, 234, 0.84);
+    }
+
+    .voucher-link {
+      color: var(--pine);
+      text-decoration: none;
+      border-bottom: 1.5px solid rgba(30, 77, 69, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: opacity 0.2s ease;
+    }
+
+    .voucher-link:hover {
+      opacity: 0.8;
+    }
+
     /* Slide 4: Split Lake Postcard Gallery */
     .split-cards {
       display: grid;
@@ -503,7 +678,7 @@
 
     .lake-card {
       position: relative;
-      height: 158px;
+      height: 140px;
       border-radius: 18px;
       overflow: hidden;
       border: 1px solid rgba(255, 255, 255, 0.2);
@@ -513,7 +688,7 @@
     }
 
     .lake-card.expanded {
-      height: 235px;
+      height: 205px;
     }
 
     .lake-card img {
@@ -568,12 +743,12 @@
       border: 1px solid rgba(214, 173, 114, 0.35);
     }
 
-    /* Slide 5: Interactive Vibe Checklist */
+    /* Slide 6: Interactive Vibe Checklist */
     .vibe-grid {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 4px;
+      gap: 7px;
+      margin-top: 2px;
       position: relative;
       z-index: 30;
     }
@@ -582,14 +757,14 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      padding: 9px 13px;
-      border-radius: 14px;
+      padding: 7.5px 12px;
+      border-radius: 13px;
       background: rgba(16, 22, 27, 0.66);
       border: 1px solid rgba(255, 255, 255, 0.2);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       color: var(--ivory);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
       cursor: pointer;
       transition: all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
@@ -843,6 +1018,7 @@
         <div class="progress-seg"><div class="progress-fill"></div></div>
         <div class="progress-seg"><div class="progress-fill"></div></div>
         <div class="progress-seg"><div class="progress-fill"></div></div>
+        <div class="progress-seg"><div class="progress-fill"></div></div>
       </div>
 
       <!-- Header -->
@@ -851,7 +1027,7 @@
           <span class="brand-dot"></span>
           <span>Für Vera</span>
         </div>
-        <div class="slide-counter" id="slideCounter">1 / 6</div>
+        <div class="slide-counter" id="slideCounter">1 / 7</div>
       </div>
 
       <!-- Slides -->
@@ -919,6 +1095,11 @@
                 Gemütlich, modern &amp; mitten in Berchtesgaden — mit eigener Küche, gemütlicher Lounge und frischen Brötchen aus der Bäckerei direkt unten im Haus.
               </p>
 
+              <a class="ext-link-pill reveal d3" href="https://www.apartments-berchtesgaden.de/" target="_blank" rel="noopener noreferrer">
+                <span>🏡 Unterkunft ansehen</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+
               <!-- Interactive Room Switcher -->
               <div class="apt-tabs reveal d4" id="aptTabs" role="tablist" aria-label="Fotos der Unterkunft">
                 <button class="apt-tab active" type="button" data-apt="0" data-caption="✨ Modernes Schlafzimmer mit eigenem Watzmann-Blick">
@@ -947,25 +1128,32 @@
           <img class="bg-photo" src="assets/obersee_fischunkelalm.jpg" alt="Obersee und Fischunkelalm" style="filter: blur(8px) brightness(0.42) saturate(1.1);" />
           <div class="scrim-deep"></div>
           <div class="content">
-            <div class="eyebrow reveal d1">Was uns dort erwartet</div>
-            <h2 class="reveal d2">Stille auf dem Wasser.<br /><span class="italic-accent">Gänsehaut im Tal.</span></h2>
+            <div class="eyebrow reveal d1">Der Königssee · Unser Herzstück</div>
+            <h2 class="reveal d2">Mittendrin am<br /><span class="italic-accent">Königssee</span></h2>
+
+            <div class="pill-row reveal d2" style="margin-top: 0; gap: 6px;">
+              <span class="pill" style="padding: 5px 10px; font-size: 11px;">🚤 Elektroboot</span>
+              <span class="pill" style="padding: 5px 10px; font-size: 11px;">🎺 Echowand</span>
+              <span class="pill" style="padding: 5px 10px; font-size: 11px;">⛪ St. Bartholomä</span>
+              <span class="pill" style="padding: 5px 10px; font-size: 11px;">💧 Obersee</span>
+            </div>
 
             <div class="split-cards reveal d3" id="lakeCards">
               <div class="lake-card" data-lake="0">
                 <img src="assets/boot_koenigssee.jpg" alt="Elektroboot auf dem Königssee vor St. Bartholomä" />
-                <span class="lake-badge">Highlight 01</span>
+                <span class="lake-badge">Königssee · Bootstour</span>
                 <div class="lake-card-overlay">
-                  <div class="lake-card-title">Per Elektroboot nach St. Bartholomä</div>
-                  <div class="lake-card-sub">Lautlos übers Wasser gleiten, Echo an der Felswand &amp; direkte Sicht auf den Watzmann.</div>
+                  <div class="lake-card-title">Lautlos nach St. Bartholomä</div>
+                  <div class="lake-card-sub">Per Elektroboot über den smaragdgrünen Fjordsee, berühmtes Trompeten-Echo &amp; Blick auf die Watzmann-Ostwand.</div>
                 </div>
               </div>
 
               <div class="lake-card" data-lake="1">
                 <img src="assets/obersee_fischunkelalm.jpg" alt="Kristallklarer Obersee mit Fischunkelalm" />
-                <span class="lake-badge">Highlight 02</span>
+                <span class="lake-badge">Königssee · Südende</span>
                 <div class="lake-card-overlay">
-                  <div class="lake-card-title">Obersee &amp; Fischunkelalm</div>
-                  <div class="lake-card-sub">Weiter bis Salet, am glasklaren Spiegelsee entlang bis zur urigen Alm am Seeufer.</div>
+                  <div class="lake-card-title">Salet, Obersee &amp; Fischunkelalm</div>
+                  <div class="lake-card-sub">Weiter bis Salet ans Ende des Königssees, am glasklaren Spiegelsee entlang bis zur Alm &amp; zum Röthbachfall.</div>
                 </div>
               </div>
             </div>
@@ -973,30 +1161,74 @@
           </div>
         </section>
 
-        <!-- SLIDE 5: HIKING, ALM & INTERACTIVE VIBE CHECKLIST -->
+        <!-- SLIDE 5: FEATURED HIKING ROUTES AT KÖNIGSSEE -->
         <section class="slide" data-index="4">
+          <div class="route-stage">
+            <img class="route-photo-layer shown" data-route="0" src="assets/koenigssee_church.jpg" alt="Blick vom Malerwinkel und der Rabenwand über den Königssee" />
+            <img class="route-photo-layer" data-route="1" src="assets/obersee_fischunkelalm.jpg" alt="Wanderung am Obersee zur Fischunkelalm und zum Röthbachfall" />
+            <div class="scrim-dark"></div>
+
+            <div class="content">
+              <div class="eyebrow reveal d1">Wander-Highlight am Königssee</div>
+              <h2 class="reveal d2">Unsere schönste<br /><span class="italic-accent">Tour direkt am See</span></h2>
+
+              <div class="route-tabs reveal d3" id="routeTabs" role="tablist" aria-label="Wanderrouten am Königssee">
+                <button class="route-tab active" type="button" data-route="0">🏔️ Malerwinkel &amp; Rabenwand</button>
+                <button class="route-tab" type="button" data-route="1">💧 Obersee &amp; Röthbachfall</button>
+              </div>
+
+              <div class="route-card reveal d4" id="routeCard">
+                <div class="route-card-head">
+                  <div class="route-name" id="routeName">Malerwinkel-Rundweg &amp; Rabenwand</div>
+                  <div class="route-waypoints" id="routeWaypoints">Seelände Königssee → Malerwinkel → Aussichtspunkt Rabenwand</div>
+                </div>
+                <div class="route-stats">
+                  <div class="route-stat">
+                    <strong id="routeDist">~5 km</strong>
+                    <span>Strecke</span>
+                  </div>
+                  <div class="route-stat">
+                    <strong id="routeTime">~1,5 Std.</strong>
+                    <span>Gehzeit</span>
+                  </div>
+                  <div class="route-stat">
+                    <strong id="routeElev">~140 hm</strong>
+                    <span id="routeLevel">Leicht–Mittel</span>
+                  </div>
+                </div>
+                <p class="route-desc" id="routeDesc">
+                  Der berühmteste Postkartenblick über den gesamten Königssee bis St. Bartholomä und auf den Watzmann — entspannt ab der Seelände durch ruhigen Bergwald bis hoch zur Felskante der Rabenwand.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SLIDE 6: ACTIVITIES & INTERACTIVE VIBE CHECKLIST -->
+        <section class="slide" data-index="5">
           <img class="bg-photo" src="assets/gotzenalm.jpg" alt="Wanderung zur Gotzenalm im Nationalpark Berchtesgaden" />
           <div class="scrim-dark"></div>
           <div class="content">
-            <div class="eyebrow reveal d1">Wandern · Genießen · Abschalten</div>
+            <div class="eyebrow reveal d1">Königssee · Wandern · Abschalten</div>
             <h2 class="reveal d2">Hoch hinaus — und abends <span class="italic-accent">einfach fallen lassen</span></h2>
             <p class="lead reveal d3">
-              Ob Panorama-Tour zur Gotzenalm, gemütlicher Kaiserschmarrn oder abends noch in die Sauna in der Watzmann Therme — worauf freust du dich am meisten?
+              Ob Elektroboot über den Königssee, Panoramatour zur Rabenwand &amp; Gotzenalm oder abends Sauna in der Watzmann Therme — worauf freust du dich am meisten?
             </p>
 
             <div class="vibe-grid reveal d4" id="vibeGrid">
-              <button class="vibe-chip picked" type="button"><span>🥾</span><span>Wandern mit Panorama</span><span class="check">✓</span></button>
-              <button class="vibe-chip picked" type="button"><span>🚤</span><span>Bootstour Königssee</span><span class="check">✓</span></button>
+              <button class="vibe-chip picked" type="button"><span>🚤</span><span>Bootstour &amp; Echo am Königssee</span><span class="check">✓</span></button>
+              <button class="vibe-chip picked" type="button"><span>🥾</span><span>Malerwinkel &amp; Rabenwand wandern</span><span class="check">✓</span></button>
+              <button class="vibe-chip" type="button"><span>💧</span><span>Obersee &amp; Röthbachfall</span><span class="check">✓</span></button>
               <button class="vibe-chip" type="button"><span>🥞</span><span>Kaiserschmarrn auf der Alm</span><span class="check">✓</span></button>
-              <button class="vibe-chip" type="button"><span>🧖‍♀️</span><span>Sauna &amp; Therme</span><span class="check">✓</span></button>
+              <button class="vibe-chip" type="button"><span>🧖‍♀️</span><span>Sauna &amp; Watzmann Therme</span><span class="check">✓</span></button>
               <button class="vibe-chip" type="button"><span>🥐</span><span>Brötchen vom Bäcker unten</span><span class="check">✓</span></button>
             </div>
             <p class="vibe-hint reveal d4">Tippe deine Favoriten an ✨</p>
           </div>
         </section>
 
-        <!-- SLIDE 6: DIGITAL VOUCHER / BOARDING PASS -->
-        <section class="slide center-layout" data-index="5">
+        <!-- SLIDE 7: DIGITAL VOUCHER / BOARDING PASS -->
+        <section class="slide center-layout" data-index="6">
           <img class="bg-photo" src="assets/berchtesgaden_watzmann.jpg" alt="Watzmann Panorama Berchtesgaden" />
           <div class="scrim-deep"></div>
           <div class="content">
@@ -1026,7 +1258,12 @@
                 </div>
                 <div class="v-span">
                   <div class="v-item-label">Unterkunft</div>
-                  <div class="v-item-val">Neumeier Apartments Berchtesgaden</div>
+                  <div class="v-item-val">
+                    <a class="voucher-link" href="https://www.apartments-berchtesgaden.de/" target="_blank" rel="noopener noreferrer">
+                      <span>Neumeier Apartments Berchtesgaden</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </div>
                 </div>
               </div>
 
@@ -1114,7 +1351,7 @@
       nextBtn.addEventListener('click', (e) => { e.stopPropagation(); goTo(current + 1); });
 
       app.addEventListener('click', (e) => {
-        if (e.target.closest('button, a, .apt-tab, .lake-card, .vibe-chip, .voucher-card')) return;
+        if (e.target.closest('button, a, .apt-tab, .lake-card, .route-tab, .route-card, .vibe-chip, .voucher-card, .ext-link-pill')) return;
         const rect = app.getBoundingClientRect();
         const relX = (e.clientX - rect.left) / rect.width;
         if (relX < 0.30) goTo(current - 1);
@@ -1180,7 +1417,56 @@
         });
       });
 
-      // Slide 5: Interactive Vibe Chips
+      // Slide 5: Interactive Königssee Hiking Route Switcher
+      const routesData = [
+        {
+          name: 'Malerwinkel-Rundweg & Rabenwand',
+          waypoints: 'Seelände Königssee → Malerwinkel → Aussichtspunkt Rabenwand',
+          dist: '~5 km',
+          time: '~1,5 Std.',
+          elev: '~140 hm',
+          level: 'Leicht–Mittel',
+          desc: 'Der berühmteste Postkartenblick über den gesamten Königssee bis St. Bartholomä und auf den Watzmann — entspannt ab der Seelände durch ruhigen Bergwald bis hoch zur Felskante der Rabenwand.'
+        },
+        {
+          name: 'Salet, Obersee & Röthbachfall',
+          waypoints: 'Boot nach Salet → Obersee → Fischunkelalm → Röthbachfall (470 m)',
+          dist: '~7 km',
+          time: '~2,5 Std.',
+          elev: '~220 hm',
+          level: 'Leicht–Mittel',
+          desc: 'Nach der Bootsfahrt ans Südende des Königssees wandern wir am smaragdgrünen Obersee entlang, kehren mit frischer Buttermilch auf der Fischunkelalm ein und laufen bis zu Deutschlands höchstem Wasserfall.'
+        }
+      ];
+      const routeTabs = document.querySelectorAll('.route-tab');
+      const routePhotos = document.querySelectorAll('.route-photo-layer');
+      const routeName = document.getElementById('routeName');
+      const routeWaypoints = document.getElementById('routeWaypoints');
+      const routeDist = document.getElementById('routeDist');
+      const routeTime = document.getElementById('routeTime');
+      const routeElev = document.getElementById('routeElev');
+      const routeLevel = document.getElementById('routeLevel');
+      const routeDesc = document.getElementById('routeDesc');
+
+      routeTabs.forEach((tab) => {
+        tab.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const idx = Number(tab.dataset.route);
+          const data = routesData[idx];
+          if (!data) return;
+          routeTabs.forEach((t) => t.classList.toggle('active', t === tab));
+          routePhotos.forEach((p) => p.classList.toggle('shown', Number(p.dataset.route) === idx));
+          routeName.textContent = data.name;
+          routeWaypoints.textContent = data.waypoints;
+          routeDist.textContent = data.dist;
+          routeTime.textContent = data.time;
+          routeElev.textContent = data.elev;
+          routeLevel.textContent = data.level;
+          routeDesc.textContent = data.desc;
+        });
+      });
+
+      // Slide 6: Interactive Vibe Chips
       const chips = document.querySelectorAll('.vibe-chip');
       chips.forEach((chip) => {
         chip.addEventListener('click', (e) => {
