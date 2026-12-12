@@ -652,6 +652,32 @@
       color: rgba(246, 242, 234, 0.84);
     }
 
+    .route-komoot-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: 12px;
+      background: rgba(214, 173, 114, 0.18);
+      border: 1px solid rgba(214, 173, 114, 0.52);
+      color: #faebd0;
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 2px;
+      transition: background 0.2s ease, transform 0.18s ease;
+    }
+
+    .route-komoot-link:hover {
+      background: rgba(214, 173, 114, 0.28);
+    }
+
+    .route-komoot-link:active {
+      transform: scale(0.97);
+    }
+
     .voucher-link {
       color: var(--pine);
       text-decoration: none;
@@ -1161,44 +1187,48 @@
           </div>
         </section>
 
-        <!-- SLIDE 5: FEATURED HIKING ROUTES AT KÖNIGSSEE -->
+        <!-- SLIDE 5: FEATURED HIKING ROUTES AT KÖNIGSSEE (KOMOOT) -->
         <section class="slide" data-index="4">
           <div class="route-stage">
-            <img class="route-photo-layer shown" data-route="0" src="assets/koenigssee_church.jpg" alt="Blick vom Malerwinkel und der Rabenwand über den Königssee" />
-            <img class="route-photo-layer" data-route="1" src="assets/obersee_fischunkelalm.jpg" alt="Wanderung am Obersee zur Fischunkelalm und zum Röthbachfall" />
+            <img class="route-photo-layer shown" data-route="0" src="assets/koenigssee_church.jpg" alt="Tiefblick von der Archenkanzel über den Königssee und zum Watzmann" />
+            <img class="route-photo-layer" data-route="1" src="assets/gotzenalm.jpg" alt="Wanderung über die Kührointhütte zur Archenkanzel im Nationalpark Berchtesgaden" />
             <div class="scrim-dark"></div>
 
             <div class="content">
-              <div class="eyebrow reveal d1">Wander-Highlight am Königssee</div>
-              <h2 class="reveal d2">Unsere schönste<br /><span class="italic-accent">Tour direkt am See</span></h2>
+              <div class="eyebrow reveal d1">Wander-Highlights am Königssee</div>
+              <h2 class="reveal d2">Unsere schönsten<br /><span class="italic-accent">Touren hoch überm See</span></h2>
 
               <div class="route-tabs reveal d3" id="routeTabs" role="tablist" aria-label="Wanderrouten am Königssee">
-                <button class="route-tab active" type="button" data-route="0">🏔️ Malerwinkel &amp; Rabenwand</button>
-                <button class="route-tab" type="button" data-route="1">💧 Obersee &amp; Röthbachfall</button>
+                <button class="route-tab active" type="button" data-route="0">🏔️ Grünstein &amp; Archenkanzel</button>
+                <button class="route-tab" type="button" data-route="1">⛰️ Kühroint &amp; Archenkanzel</button>
               </div>
 
               <div class="route-card reveal d4" id="routeCard">
                 <div class="route-card-head">
-                  <div class="route-name" id="routeName">Malerwinkel-Rundweg &amp; Rabenwand</div>
-                  <div class="route-waypoints" id="routeWaypoints">Seelände Königssee → Malerwinkel → Aussichtspunkt Rabenwand</div>
+                  <div class="route-name" id="routeName">Über den Grünstein zur Archenkanzel</div>
+                  <div class="route-waypoints" id="routeWaypoints">Hammerstiel → Grünstein-Gipfel → Archenkanzel → Schapbachalm</div>
                 </div>
                 <div class="route-stats">
                   <div class="route-stat">
-                    <strong id="routeDist">~5 km</strong>
+                    <strong id="routeDist">14,4 km</strong>
                     <span>Strecke</span>
                   </div>
                   <div class="route-stat">
-                    <strong id="routeTime">~1,5 Std.</strong>
+                    <strong id="routeTime">5:31 Std.</strong>
                     <span>Gehzeit</span>
                   </div>
                   <div class="route-stat">
-                    <strong id="routeElev">~140 hm</strong>
-                    <span id="routeLevel">Leicht–Mittel</span>
+                    <strong id="routeElev">850 hm</strong>
+                    <span id="routeLevel">Schwer</span>
                   </div>
                 </div>
                 <p class="route-desc" id="routeDesc">
-                  Der berühmteste Postkartenblick über den gesamten Königssee bis St. Bartholomä und auf den Watzmann — entspannt ab der Seelände durch ruhigen Bergwald bis hoch zur Felskante der Rabenwand.
+                  Sportliche Gipfeltour über den Grünstein bis zur spektakulären Archenkanzel — mit atemberaubendem Tiefblick auf den smaragdgrünen Königssee, das Steinerne Meer und den Watzmann.
                 </p>
+                <a class="route-komoot-link" id="routeLink" href="https://www.komoot.com/de-de/smarttour/e657309052" target="_blank" rel="noopener noreferrer">
+                  <span>🗺️ Route auf Komoot ansehen</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
           </div>
@@ -1212,13 +1242,13 @@
             <div class="eyebrow reveal d1">Königssee · Wandern · Abschalten</div>
             <h2 class="reveal d2">Hoch hinaus — und abends <span class="italic-accent">einfach fallen lassen</span></h2>
             <p class="lead reveal d3">
-              Ob Elektroboot über den Königssee, Panoramatour zur Rabenwand &amp; Gotzenalm oder abends Sauna in der Watzmann Therme — worauf freust du dich am meisten?
+              Ob Elektroboot über den Königssee, sportliche Gipfeltour über Grünstein &amp; Archenkanzel oder abends Sauna in der Watzmann Therme — worauf freust du dich am meisten?
             </p>
 
             <div class="vibe-grid reveal d4" id="vibeGrid">
               <button class="vibe-chip picked" type="button"><span>🚤</span><span>Bootstour &amp; Echo am Königssee</span><span class="check">✓</span></button>
-              <button class="vibe-chip picked" type="button"><span>🥾</span><span>Malerwinkel &amp; Rabenwand wandern</span><span class="check">✓</span></button>
-              <button class="vibe-chip" type="button"><span>💧</span><span>Obersee &amp; Röthbachfall</span><span class="check">✓</span></button>
+              <button class="vibe-chip picked" type="button"><span>🥾</span><span>Grünstein &amp; Archenkanzel wandern</span><span class="check">✓</span></button>
+              <button class="vibe-chip" type="button"><span>💧</span><span>Obersee &amp; Fischunkelalm</span><span class="check">✓</span></button>
               <button class="vibe-chip" type="button"><span>🥞</span><span>Kaiserschmarrn auf der Alm</span><span class="check">✓</span></button>
               <button class="vibe-chip" type="button"><span>🧖‍♀️</span><span>Sauna &amp; Watzmann Therme</span><span class="check">✓</span></button>
               <button class="vibe-chip" type="button"><span>🥐</span><span>Brötchen vom Bäcker unten</span><span class="check">✓</span></button>
@@ -1417,25 +1447,27 @@
         });
       });
 
-      // Slide 5: Interactive Königssee Hiking Route Switcher
+      // Slide 5: Interactive Königssee Hiking Route Switcher (Komoot Smarttours)
       const routesData = [
         {
-          name: 'Malerwinkel-Rundweg & Rabenwand',
-          waypoints: 'Seelände Königssee → Malerwinkel → Aussichtspunkt Rabenwand',
-          dist: '~5 km',
-          time: '~1,5 Std.',
-          elev: '~140 hm',
-          level: 'Leicht–Mittel',
-          desc: 'Der berühmteste Postkartenblick über den gesamten Königssee bis St. Bartholomä und auf den Watzmann — entspannt ab der Seelände durch ruhigen Bergwald bis hoch zur Felskante der Rabenwand.'
+          name: 'Über den Grünstein zur Archenkanzel',
+          waypoints: 'Hammerstiel → Grünstein-Gipfel → Archenkanzel → Schapbachalm',
+          dist: '14,4 km',
+          time: '5:31 Std.',
+          elev: '850 hm',
+          level: 'Schwer',
+          desc: 'Sportliche Gipfeltour über den Grünstein bis zur spektakulären Archenkanzel — mit atemberaubendem Tiefblick auf den smaragdgrünen Königssee, das Steinerne Meer und den Watzmann.',
+          url: 'https://www.komoot.com/de-de/smarttour/e657309052'
         },
         {
-          name: 'Salet, Obersee & Röthbachfall',
-          waypoints: 'Boot nach Salet → Obersee → Fischunkelalm → Röthbachfall (470 m)',
-          dist: '~7 km',
-          time: '~2,5 Std.',
-          elev: '~220 hm',
-          level: 'Leicht–Mittel',
-          desc: 'Nach der Bootsfahrt ans Südende des Königssees wandern wir am smaragdgrünen Obersee entlang, kehren mit frischer Buttermilch auf der Fischunkelalm ein und laufen bis zu Deutschlands höchstem Wasserfall.'
+          name: 'SalzAlpenTour: Kühroint & Archenkanzel',
+          waypoints: 'Grünsteinhütte → Kührointhütte (1.400 m) → Archenkanzel → Schönau',
+          dist: '13,3 km',
+          time: '5:07 Std.',
+          elev: '810 hm',
+          level: 'Schwer',
+          desc: 'Traumhafte Rundtour im Nationalpark Berchtesgaden: vorbei an der Grünstein- und Kührointhütte direkt zu Füßen des Watzmanns bis zur Aussichtskanzel hoch über dem Königssee.',
+          url: 'https://www.komoot.com/de-de/smarttour/e2376779020'
         }
       ];
       const routeTabs = document.querySelectorAll('.route-tab');
@@ -1447,6 +1479,7 @@
       const routeElev = document.getElementById('routeElev');
       const routeLevel = document.getElementById('routeLevel');
       const routeDesc = document.getElementById('routeDesc');
+      const routeLink = document.getElementById('routeLink');
 
       routeTabs.forEach((tab) => {
         tab.addEventListener('click', (e) => {
@@ -1463,6 +1496,7 @@
           routeElev.textContent = data.elev;
           routeLevel.textContent = data.level;
           routeDesc.textContent = data.desc;
+          routeLink.href = data.url;
         });
       });
 
